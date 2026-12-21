@@ -1,16 +1,30 @@
-## Hi there 👋
+# Byanca Ribeiro
 
-<!--
-**byancar/byancar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Java Backend | Distributed Systems | AI-Assisted Engineering**
 
-Here are some ideas to get you started:
+Software Engineer based in Brazil, with nearly two decades of experience in software development, backend engineering and enterprise applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on building scalable solutions and exploring AI-assisted software engineering workflows.
+
+## Technical expertise
+
+| Area | Technologies |
+| --- | --- |
+| Backend | Java 21, Spring Boot, Quarkus, Go |
+| Architecture | Microservices, DDD, Event-Driven Architecture |
+| Messaging | Apache Kafka |
+| Databases | MongoDB, Cosmos DB, MariaDB |
+| Cloud & DevOps | Azure, Docker, GitHub Actions, Azure DevOps |
+| AI Engineering | Claude Code, Codex, MCP, Agentic Workflows |
+
+## Current interests
+
+- AI-assisted software development
+- Distributed systems and reliability
+- Software architecture
+- ARM64 and self-hosted infrastructure
+- Open-source maintenance
+
+## Certifications
+
+- Claude Certified Developer – Foundations (CCDV-F)
