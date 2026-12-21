@@ -2,7 +2,7 @@
 
 **Software Engineer | Java Backend | Distributed Systems | AI-Assisted Engineering**
 
-Software Engineer based in Brazil, with nearly two decades of experience in software development, backend engineering and enterprise applications.
+Software Engineer based in Brazil, with experience in software development, backend engineering and enterprise applications.
 
 Currently focused on building scalable solutions and exploring AI-assisted software engineering workflows.
 
